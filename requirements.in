@@ -1,4 +1,4 @@
-ansible==14.6.0
+ansible==14.7.0
 ansible-core==2.21.7
 ansible-lint==26.11.1
 jmespath==1.1.0
