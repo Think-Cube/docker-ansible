@@ -9,4 +9,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: Think-Cube/workflows/.github/workflows/dependabot-auto-merge.yml@v1.7.0
+    uses: Think-Cube/workflows/.github/workflows/dependabot-auto-merge.yml@v1.7.3
